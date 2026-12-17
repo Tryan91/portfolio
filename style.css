@@ -1,0 +1,545 @@
+
+
+body {
+    display: block;
+    min-height: 100vh;
+    background-color: #07111f;
+    color: azure;
+    text-shadow: 0 0 10px darkred;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 24px auto;
+    border-radius: 8px;
+}
+
+section,
+.content-wrapper,
+.about-me,
+.question-section {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+
+h1,
+h2,
+h3,
+.content-wrapper h1 {
+    color: azure;
+    text-shadow: 0 0 10px darkred;
+}
+
+p,
+li,
+ul,
+ol {
+    color: azure;
+    text-shadow: 0 0 10px darkred;
+}
+
+nav,
+nav.site-nav {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: min(800px, 95%);
+    max-width: 95%;
+    min-height: 74px;
+    margin: 0 auto 25px auto;
+    padding: 20px 25px;
+    gap: 12px;
+    background-color: rgba(4, 13, 26, 0.85);
+    box-shadow: 0 0 12px darkred;
+    border-radius: 8px;
+}
+
+nav a,
+nav a:visited,
+nav.site-nav a,
+nav.site-nav a:visited {
+    flex: 1 1 180px;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 1.75rem !important;
+    color: azure !important;
+    text-decoration: none;
+    font-style: italic;
+    font-family: sans-serif;
+    transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav.site-nav a:hover,
+nav.site-nav a:focus-visible {
+    color: yellow !important;
+}
+
+nav a:active,
+nav.site-nav a:active {
+    color: azure !important;
+}
+
+/* =========================================
+   MAIN LAYOUT WRAPPER
+   ========================================= */
+.content-wrapper {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.content-wrapper h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px darkred;
+}
+
+.content-wrapper h2 {
+    clear: both;
+    margin-top: 40px;
+}
+
+/* Global Paragraph Styling */
+.content-wrapper p {
+    font-size: 1.1rem;
+    color: azure;
+    text-align: center;
+    font-style: italic;
+    margin: 15px 0;
+    /* Creates clean vertical spacing between paragraphs */
+}
+
+.content-wrapper .video-description {
+    box-sizing: border-box;
+    max-width: 700px;
+    margin: 20px auto 0;
+    padding: 18px 22px;
+    border-left: 3px solid darkred;
+    border-radius: 0 8px 8px 0;
+    background-color: rgba(7, 17, 31, 0.75);
+    color: azure;
+    font-size: 1rem;
+    font-style: normal;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Standard Images and Videos */
+.content-wrapper img,
+.content-wrapper video {
+    display: block;
+    width: min(100%, 420px);
+    /* Responsive sizing: 100% width up to 420px maximum */
+    height: auto;
+    margin: 24px auto;
+    /* Centers the media horizontally */
+}
+
+.content-wrapper video {
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+/* Sets up three equal columns for the videos and photos. */
+.video-grid,
+.photo-grid {
+    display: grid; /* Uses CSS Grid to arrange the media cards. */
+    grid-template-columns: repeat(3, 1fr); /* Gives each row three equal-width columns. */
+    gap: 20px; /* Adds space between the cards. */
+}
+
+/* Styles each box that holds a video or photo and its caption. */
+.video-card,
+.photo-card {
+    margin: 0; /* Removes the browser's default figure spacing. */
+    padding: 12px; /* Adds space between the card edge and its contents. */
+    border: 1px solid darkred; /* Adds a dark-red outline around the card. */
+    border-radius: 8px; /* Rounds the card's corners. */
+    background-color: #07111f; /* Gives the card a dark background. */
+}
+
+/* Makes the video fill its card and removes the standard video margins. */
+.content-wrapper .video-card video {
+    width: 100%; /* Uses the full width of the card. */
+    margin: 0; /* Keeps the video aligned with the card edges. */
+}
+
+/* Makes each photo fill its card without extra outside spacing. */
+.content-wrapper .photo-card img {
+    width: 100%; /* Uses the full width of the photo card. */
+    margin: 0; /* Keeps the photo aligned with the card edges. */
+}
+
+/* Gives Missouri gallery photos a matching height; object-fit crops to fill the space. */
+.content-wrapper .missouri-photo-grid .photo-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Matches Colorado thumbnail heights and crops them evenly. */
+.content-wrapper .colorado-photo-grid .photo-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Styles the text shown beneath each video or photo. */
+.video-card figcaption,
+.photo-card figcaption {
+    margin-top: 10px; /* Separates each caption from its media. */
+    color: azure; /* Makes the caption readable on the dark card. */
+    font-size: 1rem; /* Sets the caption text size. */
+    font-style: italic; /* Makes the caption italic. */
+    line-height: 1.4; /* Adds space between lines if the caption wraps. */
+    text-shadow: 0 0 10px darkred; /* Matches the dark-red glow used by the navigation. */
+}
+
+/* Shows two columns for videos and photos on medium-sized screens. */
+@media (max-width: 700px) {
+    .video-grid,
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr); /* Changes the grid to two columns on smaller screens. */
+    }
+}
+
+/* Stacks videos and photos in one column on narrow phone screens. */
+@media (max-width: 450px) {
+    .video-grid,
+    .photo-grid {
+        grid-template-columns: 1fr; /* Shows one media card per row on narrow screens. */
+    }
+}
+
+/* =========================================
+   NAVIGATION BAR
+   ========================================= */
+nav.site-nav {
+    box-sizing: border-box;
+    display: flex;
+    /* Modern flex layout to align items in a row */
+    flex-wrap: wrap;
+    /* Allows links to stack safely on mobile screens */
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    /* Wide enough to fit the large font size */
+    max-width: 95%;
+    /* Prevents the box from touching screen edges on mobile */
+    min-height: 74px;
+    margin: 0 auto 25px auto;
+    /* Centers the nav bar on the page */
+    padding: 25px;
+    gap: 12px;
+    box-shadow: 0 0 12px darkred;
+    background-color: rgba(4, 13, 26, 0.85);
+    /* Adds a dark background to make text readable */
+    border-radius: 8px;
+    /* Softens the sharp corners */
+}
+
+/* Navigation Links */
+nav.site-nav a,
+nav.site-nav a:visited {
+    flex: 1;
+    /* Forces all 4 links to take up exactly equal space */
+    text-align: center;
+    /* Centers the text perfectly inside its equal-sized box */
+    white-space: nowrap;
+    font-size: 1.75rem !important;
+    /* Locks the size perfectly across all pages */
+    color: azure !important;
+    /* Overrides browser defaults for clicked links */
+    text-decoration: none;
+    font-style: italic;
+    font-family: sans-serif;
+}
+
+nav.site-nav a:hover,
+nav.site-nav a:focus-visible {
+    color: yellow !important;
+    /* Visual feedback when hovering over a link */
+}
+
+nav.site-nav a:active {
+    color: azure !important;
+}
+
+
+
+.social-media-nav {
+    box-sizing: border-box;
+    display: flex;
+    /* Modern flex layout to align items in a row */
+    flex-wrap: wrap;
+    /* Allows links to stack safely on mobile screens */
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    /* Wide enough to fit the large font size */
+    max-width: 95%;
+    /* Prevents the box from touching screen edges on mobile */
+    min-height: 74px;
+    margin: 0 auto 25px auto;
+    /* Centers the nav bar on the page */
+    padding: 25px;
+    gap: 12px;
+    box-shadow: 0 0 12px darkred;
+    background-color: rgba(4, 13, 26, 0.85);
+    /* Adds a dark background to make text readable */
+    border-radius: 8px;
+    /* Softens the sharp corners */
+}
+
+
+
+
+
+/* =========================================
+   CONTENT BOXES (ABOUT ME & WELCOME PAGE)
+   ========================================= */
+/* Grouping text inside these dark cards stops the background art from hiding your text */
+.about-me {
+    max-width: 800px;
+    margin: 0 auto 32px;
+    padding: 20px;
+    border: 1px solid darkred;
+    border-radius: 8px;
+    background-color: #04101f;
+    color: azure;
+    text-shadow: 0 0 10px darkred;
+}
+
+.about-me h1,
+.about-me h2,
+.about-me h3 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.about-me p {
+    margin: 16px 0;
+    font-size: 18px;
+    font-style: normal;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.about-me ol {
+    padding-left: 40px;
+    text-align: left;
+}
+
+.about-me ol li {
+    text-align: left;
+}
+
+.about-me img {
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+/* Bulleted Lists inside the Content Boxes */
+.information {
+    box-sizing: border-box;
+    width: fit-content;
+    /* Shrinks the box to exactly fit the longest line of text */
+    margin: 20px auto;
+    /* Centers the list block inside the dark card */
+    padding: 0;
+    text-align: left;
+    /* Keeps the text reading naturally left-to-right */
+    list-style-position: inside;
+    /* Keeps the bullet dots neatly aligned */
+}
+
+.information li {
+    font-size: 1.1rem;
+    color: azure;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+    clear: both;
+    /* Forces the footer to sit below absolutely everything else on the page */
+    width: 100%;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: azure;
+    text-shadow: 0 0 10px darkred;
+    position: relative;
+    background-color: rgba(4, 13, 26, 0.9);
+    box-shadow: 0 0 12px darkred;
+    /* Gives the footer a solid base at the bottom */
+}
+/* Forces paragraphs inside lists to stay left-aligned next to the bullet */
+.information p {
+    text-align: left;
+    display: inline; /* Stops the paragraph from acting like a block */
+    margin: 0;
+}
+
+.gallery-list ol {
+    text-align: left;
+}
+
+.gallery-list li {
+    margin-bottom: 24px;
+}
+
+.awards-list a,
+.awards-list a:visited,
+.awards-link,
+.awards-link:visited {
+    color: azure;
+    font-size: 1rem;
+    font-style: italic;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+.awards-list a:hover,
+.awards-list a:focus-visible,
+.awards-link:hover,
+.awards-link:focus-visible {
+    color: yellow;
+}
+
+.awards-list a:active,
+.awards-link:active {
+    color: azure;
+}
+
+.content-wrapper .gallery-image {
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    margin: 12px 0 0;
+}
+
+/* Step 1: sticky keeps the nav in normal page flow until it reaches the top, then holds it there.
+   The dark background and red border match the site's theme. */
+.site-nav.sticky-nav {
+    position: sticky; /* Lets the nav scroll normally, then stick at the set top position. */
+    top: 0; /* Sets the sticking point at the top edge of the browser window. */
+    z-index: 1000;
+    border: 1px solid darkred;
+    background-color: #04101f;
+}
+
+.page-header {
+    padding: 8px 20px;
+    color: azure;
+    text-align: center;
+    text-shadow: 0 0 10px darkred;
+}
+
+.page-header p {
+    margin: 8px 0;
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.positioning-demo,
+.float-demo {
+    box-sizing: border-box;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid darkred;
+    border-radius: 8px;
+    background-color: #04101f;
+}
+
+/* Step 2: relative makes this article the reference box for the travel tip inside it. */
+.destination-article {
+    position: relative;
+    min-height: 150px;
+    padding: 58px 20px 20px;
+    border: 1px solid darkred;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.destination-article h3 {
+    margin-top: 0;
+}
+
+.content-wrapper .destination-article p,
+.content-wrapper .float-demo p {
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Step 2: absolute positions the tip using the article's edges as its reference.
+   top and right set its distance from the article's upper-right corner. */
+.journey-callout {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    max-width: calc(100% - 40px);
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid darkred;
+    background-color: #04101f;
+    color: azure;
+    font-weight: bold;
+    text-shadow: 0 0 10px darkred;
+}
+
+/* Step 5: flow-root makes this section contain the floated image's height. */
+.float-demo {
+    display: flow-root;
+    text-align: left;
+}
+
+/* Step 4: float moves the image left and lets the paragraph flow beside it. */
+.content-wrapper .float-demo .float-left {
+    float: left;
+    width: 240px;
+    max-width: 45%;
+    height: auto;
+    margin: 0 18px 12px 0;
+}
+
+/* Step 3: fixed positions the reminder relative to the browser window, even while scrolling. */
+.fixed-box {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 1001;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid darkred;
+    background-color: rgba(4, 13, 26, 0.95);
+    color: azure;
+    font-weight: bold;
+    text-shadow: 0 0 10px darkred;
+    box-shadow: 0 0 12px darkred;
+}
+
+@media (max-width: 450px) {
+    .content-wrapper .float-demo .float-left {
+        width: 40%;
+        margin-right: 12px;
+    }
+
+    .fixed-box {
+        right: 8px;
+        bottom: 8px;
+        padding: 8px 10px;
+    }
+}
