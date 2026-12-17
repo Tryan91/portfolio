@@ -3,9 +3,17 @@
 body {
     display: block;
     min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
     background-color: #07111f;
     color: azure;
     text-shadow: 0 0 10px darkred;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
 img {
@@ -22,6 +30,14 @@ section,
     max-width: 900px;
     margin: 0 auto 40px auto;
     padding: 0 20px;
+}
+
+.content-wrapper,
+.about-me,
+.photo-grid,
+nav,
+footer {
+    min-width: 0;
 }
 
 h1,
@@ -63,7 +79,8 @@ nav.site-nav a,
 nav.site-nav a:visited {
     flex: 1 1 180px;
     text-align: center;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
     font-size: 1.75rem !important;
     color: azure !important;
     text-decoration: none;
@@ -195,7 +212,7 @@ nav.site-nav {
     /* Allows links to stack safely on mobile screens */
     justify-content: space-between;
     align-items: center;
-    width: 800px;
+    width: min(800px, 95%);
     /* Wide enough to fit the large font size */
     max-width: 95%;
     /* Prevents the box from touching screen edges on mobile */
@@ -248,7 +265,7 @@ nav.site-nav a:active {
     /* Allows links to stack safely on mobile screens */
     justify-content: space-between;
     align-items: center;
-    width: 800px;
+    width: min(800px, 95%);
     /* Wide enough to fit the large font size */
     max-width: 95%;
     /* Prevents the box from touching screen edges on mobile */
@@ -461,6 +478,28 @@ footer {
 }
 
 @media (max-width: 450px) {
+    .content-wrapper,
+    .about-me,
+    section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    nav,
+    nav.site-nav,
+    .social-media-nav {
+        width: calc(100% - 16px);
+        max-width: calc(100% - 16px);
+        padding: 14px 12px;
+    }
+
+    nav a,
+    nav.site-nav a,
+    .social-media-nav a {
+        flex-basis: 100%;
+        font-size: 1.35rem !important;
+    }
+
     .content-wrapper .float-demo .float-left {
         width: 40%;
         margin-right: 12px;
