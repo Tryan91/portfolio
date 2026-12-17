@@ -179,14 +179,14 @@ nav.site-nav a:active {
     margin: 0; /* Keeps the photo aligned with the card edges. */
 }
 
-/* Gives Missouri gallery photos a matching height; object-fit crops to fill the space. */
-.content-wrapper .missouri-photo-grid .photo-card img {
+
+.content-wrapper .photo-grid .photo-card img {
     height: 180px;
     object-fit: cover;
 }
 
-/* Matches Colorado thumbnail heights and crops them evenly. */
-.content-wrapper .colorado-photo-grid .photo-card img {
+
+.content-wrapper .link-grid .photo-card img {
     height: 180px;
     object-fit: cover;
 }
