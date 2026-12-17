@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcase Your Furchild</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="site-nav sticky-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="travel-tips.html">Tips</a>
+        <a href="pets.html">Pets</a>
+    </nav>
+    <main class="content-wrapper">
+        <h1>Showcase Your Furchild</h1>
+        <img src="imgs/pets/showcase/chance-I-OR.jpg" alt="Loki resting" width="600" height="600">
+        <p>Share your favorite photos and stories about your fur babies!</p>
+        <!-- The <form> tag wraps everything. It tells the browser where and how to send the data. -->
+        <!-- 'action' specifies the URL of your backend server script that will process the file. -->
+        <!-- 'method="POST"' is required because files are too large for standard GET requests. -->
+        <!-- 'enctype="multipart/form-data"' tells the browser to break the file into secure chunks for transmission. Mandatory for file uploads! -->
+        <form action="/upload-destination" method="post" enctype="multipart/form-data">
+            <!-- The <label> provides a clickable text description for the input field, which improves accessibility. -->
+            <!-- 'for="user-file"' links this label directly to the input field that has the matching id="user-file". -->
+            <label for="user-file">Choose a file to upload:</label>
+            <!-- The <input type="file"> creates the actual 'Browse / Choose File' button on your webpage. -->
+            <!-- 'id' is a unique identifier used by the label and CSS styling. -->
+            <!-- 'name' is the key your backend server uses to look up and extract this specific file data. -->
+            <input type="file" id="user-file" name="user-file">
+            <button type="submit">Upload</button>
+        </form>
+    </main>
+    <footer>
+        <p>Follow me on social media:</p>
+
+        <p>&copy; 2026 Tom Ryan. All rights reserved. Like and follow my social media for more content! Any income
+            made from subscriptions will be donated to a charity of your choice.</p>
+    </footer>
+</body>
+
+</html>

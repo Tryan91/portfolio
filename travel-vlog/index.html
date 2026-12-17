@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Home</title>
+</head>
+
+<body>
+    <!-- Step 1: The sticky-nav class makes this main navigation stay at the top as you scroll. -->
+    <nav class="site-nav sticky-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="travel-tips.html">Tips</a>
+        <a href="pets.html">Pets</a>
+    </nav>
+    <header class="page-header">
+        <p>Tom's Travel Vlog</p>
+    </header>
+    <main class="content-wrapper">
+        <h1>Taking the first step is hard, but when you get started, you never want to look back</h1>
+        <video controls playsinline preload="metadata">
+            <source src="imgs/index-photos/vlog.mp4" type="video/mp4">
+        </video>
+        <section class="about-me">
+            <h2>About Me</h2>
+            <p>
+                Hello! Welcome to the website I made for my vlog! My name is Tom Ryan but most of my friends call me
+                either Shiny or Pichu.
+                One of my favorite things to do is travel, whether it's solo travel, traveling with my girlfriend and my
+                dogs, the biggest thing I enjoy is experiencing new cultures, meeting new people, and
+                trying new foods, learning new languages. currently, I have traveled to 5 countries and 43 states here
+                in the US and I want to share my experiences with you! I will be posting videos of my travels on this
+                website,
+                so make sure to check back often for new content. Thank you for visiting my website and I hope you enjoy
+                my content!
+            </p>
+            <h2>The countries I've visited so far:</h2>
+            <ul class="information">
+                <li>Canada🍁</li>
+                <li>Mexico🌮</li>
+                <li>Japan🌸</li>
+                <li>South Korea🪭</li>
+                <li>China🀄</li>
+            </ul>
+            <p>As you explore this site, you will find information about three states:</p>
+            <ul class="information">
+                <li>Missouri</li>
+                <li>Illinois</li>
+                <li>Colorado</li>
+            </ul>
+            <p>Since I've just started this project, I hope you'll enjoy what I have to offer so far. As time moves
+                forward, I plan to add more content and updates!</p>
+        </section>
+        <section class="positioning-demo">
+            <h2>Travel Layout Examples</h2>
+            <!-- Step 2: The article is the reference box; its travel-tip aside is positioned inside it. -->
+            <article class="destination-article">
+                <h3>Exploring Leavenworth, Washington</h3>
+                <aside class="travel-callout">Travel Tip: Take time to enjoy the waterfalls!</aside>
+                <p>Leavenworth is a memorable place to explore, with mountain scenery, flowing water, and plenty of
+                    opportunities to stop and enjoy the outdoors. Plan extra time for the journey so you can take in
+                    the views and appreciate the places you visit along the way.</p>
+            </article>
+        </section>
+        <!-- Steps 4-5: The image sits left of the text, and flow-root keeps the section wrapped around both. -->
+        <section class="float-demo">
+            <h2>A Leavenworth Travel Moment</h2>
+            <img src="imgs/index-photos/levenworthWA.jpeg"
+                alt="A waterfall in Leavenworth, Washington, during a travel stop" class="float-left">
+            <p>One of my favorite parts of traveling is finding places that make me want to slow down and look around.
+                This was taken in Leavenworth, Washington, was a great reminder that the journey can be just as
+                memorable as reaching a destination. I like to leave room in a travel day for unexpected stops,
+                photos, and time to enjoy the scenery. Sharing these moments is one of the reasons I started this
+                travel vlog, and I hope it inspires you to explore somewhere new, learn about a different place, and
+                make a few memories of your own.</p>
+        </section>
+        <h2>a sneak peak at my west coast series:Skydiving in San Diego</h2>
+        <video controls playsinline preload="metadata">
+            <source src="imgs/index-photos/skydiving-SanDiego.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+        </video>
+    </main>
+    <!-- Step 3: The fixed reminder stays at the bottom-right of the browser window while scrolling. -->
+    <aside class="fixed-box" aria-label="Pinned travel reminder">📌 Keep exploring!</aside>
+    <footer>
+        <p>Follow me on social media:</p>
+        <nav class="social-media-nav" aria-label="Social media">
+            <a href="https://www.youtube.com/@ShinyPichuu" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-youtube"></i>YouTube
+            </a>
+            <a href="https://www.tiktok.com/@shinypichu1" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-tiktok"></i>TikTok
+            </a>
+            <a href="https://www.twitch.tv/shinypichuuuu" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-twitch"></i>Twitch
+            </a>
+        </nav>
+        <p>&copy; 2026 Tom Ryan. All rights reserved. Like and follow my social media for more content! Any income
+            made from subscriptions will be donated to a charity of your choice.</p>
+    </footer>
+</body>
+
+</html>
