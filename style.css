@@ -471,4 +471,11 @@ footer {
         bottom: 8px;
         padding: 8px 10px;
     }
+    
+    .hero-image {
+    width: 100%;
+    max-width: 356px;
+    height: auto;
+    display: block;
+}
 }
