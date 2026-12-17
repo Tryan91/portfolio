@@ -18,8 +18,7 @@ img {
 
 section,
 .content-wrapper,
-.about-me,
-.question-section {
+.about-me {
     max-width: 900px;
     margin: 0 auto 40px auto;
     padding: 0 20px;
@@ -27,7 +26,6 @@ section,
 
 h1,
 h2,
-h3,
 .content-wrapper h1 {
     color: azure;
     text-shadow: 0 0 10px darkred;
@@ -118,21 +116,6 @@ nav.site-nav a:active {
     /* Creates clean vertical spacing between paragraphs */
 }
 
-.content-wrapper .video-description {
-    box-sizing: border-box;
-    max-width: 700px;
-    margin: 20px auto 0;
-    padding: 18px 22px;
-    border-left: 3px solid darkred;
-    border-radius: 0 8px 8px 0;
-    background-color: rgba(7, 17, 31, 0.75);
-    color: azure;
-    font-size: 1rem;
-    font-style: normal;
-    line-height: 1.7;
-    text-align: left;
-}
-
 /* Standard Images and Videos */
 .content-wrapper img,
 .content-wrapper video {
@@ -149,8 +132,7 @@ nav.site-nav a:active {
     background: #000;
 }
 
-/* Sets up three equal columns for the videos and photos. */
-.video-grid,
+/* Sets up three equal columns for photos. */
 .photo-grid {
     display: grid; /* Uses CSS Grid to arrange the media cards. */
     grid-template-columns: repeat(3, 1fr); /* Gives each row three equal-width columns. */
@@ -158,19 +140,12 @@ nav.site-nav a:active {
 }
 
 /* Styles each box that holds a video or photo and its caption. */
-.video-card,
 .photo-card {
     margin: 0; /* Removes the browser's default figure spacing. */
     padding: 12px; /* Adds space between the card edge and its contents. */
     border: 1px solid darkred; /* Adds a dark-red outline around the card. */
     border-radius: 8px; /* Rounds the card's corners. */
     background-color: #07111f; /* Gives the card a dark background. */
-}
-
-/* Makes the video fill its card and removes the standard video margins. */
-.content-wrapper .video-card video {
-    width: 100%; /* Uses the full width of the card. */
-    margin: 0; /* Keeps the video aligned with the card edges. */
 }
 
 /* Makes each photo fill its card without extra outside spacing. */
@@ -185,14 +160,7 @@ nav.site-nav a:active {
     object-fit: cover;
 }
 
-
-.content-wrapper .link-grid .photo-card img {
-    height: 180px;
-    object-fit: cover;
-}
-
 /* Styles the text shown beneath each video or photo. */
-.video-card figcaption,
 .photo-card figcaption {
     margin-top: 10px; /* Separates each caption from its media. */
     color: azure; /* Makes the caption readable on the dark card. */
@@ -204,7 +172,6 @@ nav.site-nav a:active {
 
 /* Shows two columns for videos and photos on medium-sized screens. */
 @media (max-width: 700px) {
-    .video-grid,
     .photo-grid {
         grid-template-columns: repeat(2, 1fr); /* Changes the grid to two columns on smaller screens. */
     }
@@ -212,7 +179,6 @@ nav.site-nav a:active {
 
 /* Stacks videos and photos in one column on narrow phone screens. */
 @media (max-width: 450px) {
-    .video-grid,
     .photo-grid {
         grid-template-columns: 1fr; /* Shows one media card per row on narrow screens. */
     }
@@ -318,8 +284,7 @@ nav.site-nav a:active {
 }
 
 .about-me h1,
-.about-me h2,
-.about-me h3 {
+.about-me h2 {
     margin-top: 0;
     text-align: center;
 }
@@ -392,16 +357,6 @@ footer {
     margin: 0;
 }
 
-.gallery-list ol {
-    text-align: left;
-}
-
-.gallery-list li {
-    margin-bottom: 24px;
-}
-
-.awards-list a,
-.awards-list a:visited,
 .awards-link,
 .awards-link:visited {
     color: azure;
@@ -411,23 +366,13 @@ footer {
     text-decoration: none;
 }
 
-.awards-list a:hover,
-.awards-list a:focus-visible,
 .awards-link:hover,
 .awards-link:focus-visible {
     color: yellow;
 }
 
-.awards-list a:active,
 .awards-link:active {
     color: azure;
-}
-
-.content-wrapper .gallery-image {
-    width: 600px;
-    max-width: 100%;
-    height: auto;
-    margin: 12px 0 0;
 }
 
 /* Step 1: sticky keeps the nav in normal page flow until it reaches the top, then holds it there.
@@ -463,22 +408,6 @@ footer {
     border-radius: 8px;
     background-color: #04101f;
 }
-
-
-.destination-article {
-    position: relative;
-    min-height: 150px;
-    padding: 58px 20px 20px;
-    border: 1px solid darkred;
-    border-radius: 8px;
-    text-align: left;
-}
-
-.destination-article h3 {
-    margin-top: 0;
-}
-
-.content-wrapper .destination-article p,
 .content-wrapper .float-demo p {
     line-height: 1.7;
     text-align: left;
